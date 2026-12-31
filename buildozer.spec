@@ -9,6 +9,7 @@ requirements = python3,kivy
 orientation = portrait
 fullscreen = 0
 android.permissions = READ_EXTERNAL_STORAGE,WRITE_EXTERNAL_STORAGE
+android.accept_sdk_license = True
 
 [buildozer]
 log_level = 2
